@@ -1,1 +1,3 @@
-Welcome to the dede_en2b wiki!
+# Minutes
+* [1st meeting: 2022 02 07](https://github.com/Arquisoft/dede_en2b/wiki/2022-02-07-Meeting)
+* [2nd meeting: 2022 02 14](https://github.com/Arquisoft/dede_en2b/wiki/2022-02-14-Meeting)
