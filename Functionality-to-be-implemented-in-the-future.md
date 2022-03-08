@@ -1,3 +1,4 @@
 - [ ] Add a page with icons for every product category
 - [ ] Filters by category
 - [ ] Implement the search function
+- [ ] When clicking on the image of a product a page with details of the product will be shown
