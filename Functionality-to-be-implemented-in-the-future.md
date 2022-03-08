@@ -1,3 +1,3 @@
 - [ ] Add a page with icons for every product category
-- [ ] Filters by categories
+- [ ] Filters by category
 - [ ] Implement the search function
