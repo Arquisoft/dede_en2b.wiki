@@ -13,6 +13,6 @@
 * [Backend language](https://github.com/Arquisoft/dede_en2b/wiki/Backend-language)
 * [Application architecture]()
 * [Database]()
-* [SOLID Libraries]()
+* [SOLID Libraries](https://github.com/Arquisoft/dede_en2b/wiki/SOLID-Libraries)
 * [Payment API]()
 * [Shopping cart architecture](https://github.com/Arquisoft/dede_en2b/wiki/Shopping-cart)
