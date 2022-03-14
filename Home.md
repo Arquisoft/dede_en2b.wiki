@@ -15,4 +15,4 @@
 * [Database]()
 * [SOLID Libraries]()
 * [Payment API]()
-* [Shopping cart architecture]()
+* [Shopping cart architecture](https://github.com/Arquisoft/dede_en2b/wiki/Shopping-cart)
