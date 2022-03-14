@@ -1,3 +1,6 @@
-# Home page
-
-# Minutes
+* [1st meeting: 2022 02 07](https://github.com/Arquisoft/dede_en2b/wiki/2022-02-07-Meeting)
+* [2nd meeting: 2022 02 14](https://github.com/Arquisoft/dede_en2b/wiki/2022-02-14-Meeting)
+* [3rd meeting: 2022 02 21](https://github.com/Arquisoft/dede_en2b/wiki/2022-02-21-Meeting)
+* [4th meeting: 2022 02 28](https://github.com/Arquisoft/dede_en2b/wiki/2022-02-28-Meeting)
+* [5th meeting: 2022 03 07](https://github.com/Arquisoft/dede_en2b/wiki/2022-03-07-Meeting)
+* [6th meeting: 2022 03 14](https://github.com/Arquisoft/dede_en2b/wiki/2022-03-14-Meeting)
