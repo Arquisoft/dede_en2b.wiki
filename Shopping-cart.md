@@ -1,0 +1,2 @@
+The shopping cart is stored in the frontend and its content is only sent to the database during checkout.
+The decision of storing it in the front end was made to minimize the number of calls from the front end to the backend and so improve the performance
