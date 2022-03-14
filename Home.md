@@ -10,3 +10,7 @@
 * [Future funcionalities](https://github.com/Arquisoft/dede_en2b/wiki/Functionality-to-be-implemented-in-the-future)
 
 # Architectural records
+* [Backend]()
+* [Application architecture]()
+* [Database]()
+* [SOLID API]()
