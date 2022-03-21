@@ -5,6 +5,7 @@
 * [4th meeting: 2022 02 28](https://github.com/Arquisoft/dede_en2b/wiki/2022-02-28-Meeting)
 * [5th meeting: 2022 03 07](https://github.com/Arquisoft/dede_en2b/wiki/2022-03-07-Meeting)
 * [6th meeting: 2022 03 14](https://github.com/Arquisoft/dede_en2b/wiki/2022-03-14-Meeting)
+* [7th meeting: 2022 03 21](https://github.com/Arquisoft/dede_en2b/wiki/2022-03-21-Meeting)
 
 # Functionality
 * [Future funcionalities](https://github.com/Arquisoft/dede_en2b/wiki/Functionality-to-be-implemented-in-the-future)
