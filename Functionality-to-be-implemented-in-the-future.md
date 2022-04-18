@@ -8,3 +8,4 @@
 - [ ] Add more unitary tests and acceptance tests
 - [ ] When clicking in an order a page with its details is shown
 - [ ] Send email with order when it is completed
+- [ ] Admin role: can add products, see all the orders
