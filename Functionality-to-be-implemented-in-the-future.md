@@ -9,3 +9,4 @@
 - [ ] When clicking in an order a page with its details is shown
 - [ ] Send email with order when it is completed
 - [ ] Admin role: can add products, see all the orders
+- [ ] Get customized domain and put in GitHub (instead of IP)
