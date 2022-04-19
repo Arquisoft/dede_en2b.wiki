@@ -1,7 +1,7 @@
 - [ ] Add a page with icons for every product category
 - [ ] Filters by category
 - [x] Implement the search function
-- [ ] When clicking on the image of a product a page with details of the product will be shown
+- [x] When clicking on the image of a product a page with details of the product will be shown
 - [ ] Add a pagination system to the page where all the products are shown
 - [x] Make a carousel of images in the home page (change current way of showing featured products)
 - [ ] Add ratings to products
