@@ -12,3 +12,4 @@
 - [ ] Get customized domain and put in GitHub (instead of IP)
 - [ ] Fix bug cannot GET / **** when reloading the page
 - [ ] Add footer
+- [ ] Make sidebar hideable
