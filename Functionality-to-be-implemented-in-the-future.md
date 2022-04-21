@@ -4,11 +4,11 @@
 - [ ] Add 'about us' page
 
 - [ ] Send email with order when it is completed
+- [ ] Get customized domain and put in GitHub (instead of IP)
 - [ ] Filters by category
 - [ ] When clicking in an order a page with its details is shown
 - [ ] Admin role: can add products, see all the orders
 - [ ] Add more unitary tests and acceptance tests
-- [ ] Get customized domain and put in GitHub (instead of IP)
 - [ ] Fix bug cannot GET / **** when reloading the page
 
 - [ ] Add a pagination system to the page where all the products are shown
