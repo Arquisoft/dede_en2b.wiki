@@ -1,15 +1,19 @@
-- [ ] Add a page with icons for every product category
-- [ ] Filters by category
-- [x] Implement the search function
-- [x] When clicking on the image of a product a page with details of the product will be shown
-- [ ] Add a pagination system to the page where all the products are shown
-- [x] Make a carousel of images in the home page (change current way of showing featured products)
 - [ ] Add ratings to products
-- [ ] Add more unitary tests and acceptance tests
-- [ ] When clicking in an order a page with its details is shown
+- [ ] Make sidebar hideable
+- [ ] Add footer
+- [ ] Add 'about us' page
+
 - [ ] Send email with order when it is completed
+- [ ] Filters by category
+- [ ] When clicking in an order a page with its details is shown
 - [ ] Admin role: can add products, see all the orders
+- [ ] Add more unitary tests and acceptance tests
 - [ ] Get customized domain and put in GitHub (instead of IP)
 - [ ] Fix bug cannot GET / **** when reloading the page
-- [ ] Add footer
-- [ ] Make sidebar hideable
+
+- [ ] Add a pagination system to the page where all the products are shown
+- [ ] Add a page with icons for every product category
+
+- [x] Make a carousel of images in the home page (change current way of showing featured products)
+- [x] When clicking on the image of a product a page with details of the product will be shown
+- [x] Implement the search function
