@@ -3,6 +3,8 @@
 - [ ] Add footer
 - [ ] Add 'about us' page
 
+-------------
+
 - [ ] Send email with order when it is completed
 - [ ] Get customized domain and put in GitHub (instead of IP)
 - [ ] Filters by category
