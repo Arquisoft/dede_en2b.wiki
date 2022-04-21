@@ -16,6 +16,8 @@
 - [ ] Add a pagination system to the page where all the products are shown
 - [ ] Add a page with icons for every product category
 
+-------------
+
 - [x] Make a carousel of images in the home page (change current way of showing featured products)
 - [x] When clicking on the image of a product a page with details of the product will be shown
 - [x] Implement the search function
