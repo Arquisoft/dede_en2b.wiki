@@ -7,7 +7,6 @@
 - [ ] Send email with order when it is completed
 - [ ] Get customized domain and put in GitHub (instead of IP)
 - [ ] Filters by category
-- [ ] When clicking in an order a page with its details is shown
 - [ ] Admin role: can add products, see all the orders
 - [ ] Add more unitary tests and acceptance tests
 - [ ] Fix bug cannot GET / **** when reloading the page
@@ -21,3 +20,4 @@
 - [x] When clicking on the image of a product a page with details of the product will be shown
 - [x] Implement the search function
 - [x] Make sidebar hideable
+- [x] When clicking in an order a page with its details is shown
