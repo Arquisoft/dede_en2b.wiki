@@ -10,8 +10,6 @@
 - [ ] Fix bug cannot GET / **** when reloading the page
 
 - [ ] Add a pagination system to the page where all the products are shown
-- [ ] Add a page with icons for every product category
-
 -------------
 
 - [x] Add ratings to products (almost, 2 minor bugs)
@@ -22,3 +20,5 @@
 - [x] Implement the search function
 - [x] Make sidebar hideable
 - [x] When clicking in an order a page with its details is shown
+- [x] Add a page with icons for every product category
+
