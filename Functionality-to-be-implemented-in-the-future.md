@@ -8,7 +8,6 @@
 - [ ] Admin role: can add products, see all the orders
 - [ ] Add more unitary tests and acceptance tests
 - [ ] Fix bug cannot GET / **** when reloading the page
-
 - [ ] Add a pagination system to the page where all the products are shown
 -------------
 
