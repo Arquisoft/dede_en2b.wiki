@@ -3,7 +3,6 @@
 -------------
 
 - [ ] Send email with order when it is completed
-- [ ] Get customized domain and put in GitHub (instead of IP)
 - [ ] Filters by category
 - [ ] Admin role: can add products, see all the orders
 - [ ] Add more unitary tests and acceptance tests
@@ -11,6 +10,7 @@
 - [ ] Add a pagination system to the page where all the products are shown
 -------------
 
+- [x] Get customized domain and put in GitHub (instead of IP)
 - [x] Add ratings to products (almost, 2 minor bugs)
 - [x] Add footer
 - [x] Add 'about us' page
